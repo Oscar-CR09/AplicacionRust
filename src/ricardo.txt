@@ -1,0 +1,11 @@
+por si hay un error ejecutamos o instamos el ambiente virtual
+pip install virtualenv
+los requerimientos deben estar donde esta la carpte de env 
+para activar nuestro entorno de ambiente virtual es 
+source env/bin/script/""
+y ya instalamos todos los paquete de pip install -r requi
+
+
+detener el ambiente virtual
+
+python -m venv env
